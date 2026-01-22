@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Status</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <b>ROOMIFY</b>
+  <a href="data_pemesanan.html">← Kembali</a>
+</div>
+
+<div class="container" style="max-width:520px">
+  <div class="card">
+    <h2>Update Status Pemesanan</h2>
+    <p style="opacity:.6;margin:10px 0 30px">
+      Admin dapat menyetujui atau menolak pemesanan ruangan
+    </p>
+
+    <label>Nama Peminjam</label>
+    <input value="Budi" disabled>
+
+    <label style="margin-top:20px">Ruangan</label>
+    <input value="Ruang 301" disabled>
+
+    <label style="margin-top:20px">Status</label>
+    <select>
+      <option>Menunggu</option>
+      <option>Disetujui</option>
+      <option>Ditolak</option>
+    </select>
+
+    <div style="display:flex;gap:15px;margin-top:30px">
+      <a href="data_pemesanan.html" class="btn">Simpan</a>
+      <a href="data_pemesanan.html" class="btn danger">Batal</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

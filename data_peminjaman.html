@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Data Peminjaman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Data Peminjaman</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nama</th>
+        <th>Ruangan</th>
+        <th>Tanggal</th>
+      </tr>
+    </thead>
+    <tbody id="data"></tbody>
+  </table>
+</div>
+
+<script>
+let data = JSON.parse(localStorage.getItem("peminjaman")) || [];
+let tbody = document.getElementById("data");
+
+data.forEach(item => {
+  tbody.innerHTML += `
+    <tr>
+      <td>${item.nama}</td>
+      <td>${item.ruangan}</td>
+      <td>${item.tanggal}</td>
+    </tr>
+  `;
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+/* ===== RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Plus Jakarta Sans',sans-serif;
+}
+
+/* ===== ROOT ===== */
+:root{
+  --glass:rgba(255,255,255,.12);
+  --border:rgba(255,255,255,.25);
+  --accent:#38bdf8;
+  --danger:#ef4444;
+  --ok:#22c55e;
+  --wait:#facc15;
+}
+
+/* ===== BODY (BACKGROUND KAMPUS / RUANGAN) ===== */
+html, body{
+  width:100%;
+  min-height:100%;
+}
+
+body{
+  color:white;
+
+  background:
+    linear-gradient(rgba(2,6,23,.7), rgba(2,6,23,.85)),
+    url("ruangan kampus.png");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:rgba(2,6,23,.6);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:24px;
+  opacity:.75;
+}
+
+.navbar a:hover{
+  opacity:1;
+  color:var(--accent);
+}
+
+/* ===== CONTAINER ===== */
+.container{
+  padding:60px;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* ===== GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+/* ===== CARD / GLASS ===== */
+.card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:28px;
+  backdrop-filter:blur(20px);
+  box-shadow:0 30px 60px rgba(0,0,0,.45);
+}
+
+/* ===== BUTTON ===== */
+.btn{
+  background:linear-gradient(135deg,var(--accent),#60a5fa);
+  color:black;
+  padding:14px 22px;
+  border-radius:14px;
+  font-weight:700;
+  border:none;
+  cursor:pointer;
+}
+
+.btn:hover{
+  opacity:.9;
+}
+
+.btn.danger{
+  background:linear-gradient(135deg,#fb7185,var(--danger));
+  color:white;
+}
+
+/* ===== FORM ===== */
+input, select{
+  width:100%;
+  padding:14px 16px;
+  border-radius:14px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.08);
+  color:white;
+  margin-top:12px;
+}
+
+input::placeholder{
+  color:rgba(255,255,255,.5);
+}
+
+/* ===== TABLE ===== */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+th, td{
+  padding:16px;
+  border-bottom:1px solid var(--border);
+  text-align:left;
+}
+
+th{
+  opacity:.7;
+  font-size:14px;
+}
+
+/* ===== STATUS ===== */
+.ok{color:var(--ok)}
+.wait{color:var(--wait)}
+.no{color:var(--danger)}

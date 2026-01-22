@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tambah Peminjaman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Form Peminjaman</h2>
+
+  <form id="formPeminjaman">
+    <input id="nama" placeholder="Nama" required>
+
+    <select id="ruangan" required>
+      <option value="">Pilih Ruangan</option>
+      <option>Lab Komputer</option>
+      <option>Ruang 301</option>
+      <option>Ruang 206</option>
+      <option>Lab Software Engineering</option>
+    </select>
+
+    <input type="date" id="tanggal" required>
+
+    <button type="submit" class="btn">Simpan</button>
+  </form>
+</div>
+
+<script>
+document.getElementById("formPeminjaman").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let data = {
+    nama: nama.value,
+    ruangan: ruangan.value,
+    tanggal: tanggal.value
+  };
+
+  let list = JSON.parse(localStorage.getItem("peminjaman")) || [];
+  list.push(data);
+  localStorage.setItem("peminjaman", JSON.stringify(list));
+
+  window.location.href = "data_peminjaman.html";
+});
+</script>
+
+</body>
+</html>
